@@ -1,0 +1,15 @@
+{
+	"name": "sugunadatafactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "a5c5e40a-2182-467e-b360-8ce0e05e8a5c",
+		"tenantId": "515774cf-3656-40ec-8221-413d2c8f7020"
+	}
+}
